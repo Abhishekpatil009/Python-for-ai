@@ -1,0 +1,40 @@
+{
+  // ---------------------------
+  // PYTHON WORKSPACE SETTINGS
+  // ---------------------------
+
+  // Use .venv inside this workspace
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+
+  // Auto-activate venv in terminal
+  "python.terminal.activateEnvInCurrentTerminal": true,
+
+  // Run terminal commands in the file directory
+  "python.terminal.executeInFileDir": true,
+
+  // Code formatting
+  "editor.formatOnSave": true,
+  "python.formatting.provider": "black",
+
+  // Linting + Type checking
+  "python.linting.enabled": true,
+  "python.analysis.typeCheckingMode": "basic",
+
+  // Jupyter Notebook support
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+
+  // --------------------------------
+  // CODE RUNNER (Correct & Clean)
+  // --------------------------------
+
+  "code-runner.runInTerminal": true,
+
+  // Make Code Runner use venv interpreter
+  "code-runner.executorMap": {
+    "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+  },
+
+  // Prevent Code Runner from using a NEW terminal every time
+  "code-runner.preserveFocus": true,
+  "code-runner.clearPreviousOutput": false
+}
